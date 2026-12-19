@@ -1,0 +1,24 @@
+{
+  "DATA": {
+    "https://github.com": {
+      "title_id": "APOL00001",
+      "region": "ALL",
+      "name": "[LOKO-_-MODZ] Apollo Save Tool",
+      "version": "02.10",
+      "release": "19-12-2026",
+      "size": 22806528,
+      "min_fw": "5.05",
+      "cover_url": null
+    },
+    "https://github.com": {
+      "title_id": "JOBE00001",
+      "region": "ALL",
+      "name": "[LOKO-_-MODZ] Jobee's Lair (Beta 6)",
+      "version": "00.16",
+      "release": "19-12-2026",
+      "size": 39321600,
+      "min_fw": "5.05",
+      "cover_url": null
+    }
+  }
+}
