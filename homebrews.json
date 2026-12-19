@@ -19,6 +19,16 @@
       "size": 39321600,
       "min_fw": "5.05",
       "cover_url": null
+    },
+    "https://r2.dev": {
+      "title_id": "PKGI13337",
+      "region": "ALL",
+      "name": "[LOKO-_-MODZ] LOKO-_-MODZ Store",
+      "version": "01.00",
+      "release": "19-12-2026",
+      "size": 101318656,
+      "min_fw": "5.05",
+      "cover_url": null
     }
   }
 }
